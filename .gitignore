@@ -1,0 +1,34 @@
+# Old Dutch source file (replaced by garden_stake.scad)
+groente_label.scad
+
+# Development / debug SCAD files
+compare.scad
+compare2.scad
+inspect_*.scad
+measure.scad
+pin_topdown.scad
+preview_vertical.scad
+tomaat_experiment.scad
+
+# Render previews and debug images
+preview_*.png
+inspect_*.png
+compare*.png
+pin_shape.png
+
+# Misc
+*.svg
+*.3mf
+rens-opdracht.3mf
+Lente_ui.stl
+tomaat_icon.svg
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+stl/Punt_Paprika_2regel.stl
+stl/Punt_Paprika_stacked.stl
