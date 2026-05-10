@@ -8,21 +8,21 @@ optional divider rule.
 
 ## Files
 
-- `garden_stake.scad` — Parametric model (open in OpenSCAD)
-- `export_all.sh` — Batch export of every label to STL
-- `stl/` — Pre-rendered STL files ready to print
+- `garden_stake.scad` - Parametric model (open in OpenSCAD)
+- `export_all.sh` - Batch export of every label to STL
+- `stl/` - Pre-rendered STL files ready to print
 
 ## Usage
 
 Open `garden_stake.scad` in OpenSCAD. Use the **Customizer** to set:
 
-- `label` — Top line text (or the only line, if `label2` is empty)
-- `label2` — Optional second line for long names
-- `total_length` — Stake length (default 255 mm)
-- `text_size` — Letter size for single-line labels (default 20 mm)
-- `multiline_text_size` — Letter size when using two lines (default 15 mm)
-- `divider_thickness` — Rule line between rows (0 = off)
-- `divider_extra_length` — How far the rule extends past the text
+- `label` - Top line text (or the only line, if `label2` is empty)
+- `label2` - Optional second line for long names
+- `total_length` - Stake length (default 255 mm)
+- `text_size` - Letter size for single-line labels (default 20 mm)
+- `multiline_text_size` - Letter size when using two lines (default 15 mm)
+- `divider_thickness` - Rule line between rows (0 = off)
+- `divider_extra_length` - How far the rule extends past the text
 
 Press **F6** for a full render, then **File → Export → Export as STL**.
 
@@ -47,5 +47,5 @@ supports. Recommended:
 
 ## License
 
-[Creative Commons Attribution-NonCommercial 4.0](LICENSE) — free to use,
+[Creative Commons Attribution-NonCommercial 4.0](LICENSE) - free to use,
 adapt and share for non-commercial purposes with attribution.
